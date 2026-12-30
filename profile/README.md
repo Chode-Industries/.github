@@ -48,3 +48,5 @@ This part is lawyer. Lawyer has no jokes.
 Our tools come as they are, with no warranty of any kind. We aren't responsible for what you send or receive with them, or for lost files, leaked data, or any other damage. You're responsible for having the right to share what you share, and for following the law where you are. Don't bet anyone's safety on them.
 
 MIT or Apache 2.0, whichever you like.
+
+<p align="center"><b>Glory to File Hole.</b></p>
