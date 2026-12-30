@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center">Free, open source tools that do one job and then get out of the way.</p>
+<p align="center">Free, open source tools that do one job and then disappear themsleves and leave no trace.</p>
 
 ## File Hole
 
