@@ -26,7 +26,7 @@ Where I grew up, wall had ears, lamp had ears, and neighbour had ears and also n
 - **More people, more speed.** In a bigger room, people pass on the pieces they already have
 - **On Windows, Linux and Android**, and you can build it for macOS. Any of them can join any other
 - **Nothing left behind.** No history and no logs. If a computer crashes halfway through, what's left on its disk can't be read, unless you chose to save straight into the folder
-- **Skins.** Even in hard times, there must be skins
+- **Hardened Winamp skin parser.** Even in hard times, there must be skins, and nobody checks skins like we check skins
 
 ### How two devices find each other
 
