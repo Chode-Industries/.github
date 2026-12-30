@@ -7,14 +7,14 @@
 
 <p align="center">Free, open source tools that do one job, then disappear themselves and leave no trace.</p>
 
-Welcome to factory, comrade. Officially, this factory makes pipe fittings. Officially, you were never here. All staff trained in gulag. Very punctual, very good with shovel.
+Welcome to factory, comrade. Officially, this factory makes pipe fittings. Officially, sign outside says resort. Officially, you were never here. All staff trained in gulag. Very punctual, very good with shovel.
 
 Where I grew up, wall had ears, lamp had ears, and neighbour had ears and also notebook. Now everybody has telephone that does all three, and pays monthly for it. We do not like. So we make tools that know nothing. You cannot question a hammer.
 
 ## File Hole
 
 <p align="center">
-  <a href="https://github.com/Chode-Industries/filehole"><img src="digging.gif" width="520" alt="He digs a pipe from your hole to theirs, and your files go through it"></a>
+  <a href="https://github.com/Chode-Industries/filehole"><img src="digging.gif" width="520" alt="He squats and smokes behind the wire, hops into the hole, and digs a pipe from yours to theirs. Your files go through it"></a>
 </p>
 
 **[Go to the hole](https://github.com/Chode-Industries/filehole).** You open a room, send friend a link, and files go straight from your device to theirs. You close it, it's gone. Inspector finds field.
@@ -37,7 +37,7 @@ Both go to a free public torrent tracker under a random number that only your li
 Everybody says "private". Nobody says from who. We say it here, before you find out by yourself:
 
 - People you connect to directly can see your internet address, and you can see theirs
-- The tracker sees that two addresses met, and when. Going through Tor hides your address from it
+- The tracker sees that two addresses met, and when. Going through Tor, which is built in, hides your address from it
 - Your internet provider can see that you're sending something, but not what
 - Two very strict networks can't always connect directly
 
