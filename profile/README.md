@@ -31,6 +31,10 @@ We'd rather say it here than have you find out:
 - Your internet provider can see that you're sending something, but not what.
 - Two very strict networks can't always connect directly.
 
+### Use it at your own risk
+
+Our tools come as they are, with no warranty of any kind. We aren't responsible for what you send or receive with them, or for lost files, leaked data, or any other damage. You're responsible for having the right to share what you share, and for following the law where you are. Nobody outside has reviewed File Hole's security yet, so don't bet anyone's safety on it.
+
 ### When
 
 It works in our tests on Windows, Mac and Linux. Before we call it ready, it has to hold up between real homes, and somebody who didn't build it has to try to break it. The code goes public with the first release, under MIT or Apache 2.0, whichever you like.
