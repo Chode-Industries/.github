@@ -9,13 +9,15 @@
 
 ## File Hole
 
-**Coming soon.** A room for passing files straight between computers. Open one, send your friends the link, and the files go across. When you close it, it's gone.
+**[It's out](https://github.com/Chode-Industries/filehole).** A room for passing files straight between devices. Open one, send your friends the link, and the files go across. When you close it, it's gone.
 
-- **No server, no account, no upload.** The room runs on the computer of the person who opened it. Files go directly from one computer to the other.
+- **No server, no account, no upload.** The room runs on the device of whoever opened it. Files go directly from one device to the other.
 - **Locked the whole way.** Everything is encrypted between the people in the room. The connections use keys meant to hold up against future quantum computers too.
 - **You decide who gets in.** Each person who knocks reads you a code, and you pick it out of four. The wrong one keeps them out.
 - **Big files are fine.** Up to 20 TB at a time, and nothing to pay. Drop out halfway and it carries on when you're back.
 - **More people, more speed.** In a bigger room, people pass on the pieces they already have.
+- **On Windows, Linux and Android**, and you can build it for macOS. Any of them can join any other.
+- **Winamp skins.** Obviously.
 - **Nothing left behind.** No history and no logs. If a computer crashes halfway through, what's left on its disk can't be read.
 
 ### How two computers find each other
@@ -33,8 +35,6 @@ We'd rather say it here than have you find out:
 
 ### Use it at your own risk
 
-Our tools come as they are, with no warranty of any kind. We aren't responsible for what you send or receive with them, or for lost files, leaked data, or any other damage. You're responsible for having the right to share what you share, and for following the law where you are. Nobody outside has reviewed File Hole's security yet, so don't bet anyone's safety on it.
+Our tools come as they are, with no warranty of any kind. We aren't responsible for what you send or receive with them, or for lost files, leaked data, or any other damage. You're responsible for having the right to share what you share, and for following the law where you are. File Hole is an alpha, so don't bet anyone's safety on it.
 
-### When
-
-It works in our tests on Windows, Mac and Linux. Before we call it ready, it has to hold up between real homes, and somebody who didn't build it has to try to break it. The code goes public with the first release, under MIT or Apache 2.0, whichever you like.
+MIT or Apache 2.0, whichever you like.
