@@ -22,7 +22,7 @@ Where I grew up, wall had ears, lamp had ears, and neighbour had ears and also n
 - **No server, no account, no upload.** Room runs on device of whoever opened it. There is no office to raid
 - **Locked the whole way.** Everything is encrypted between people in the room, with keys meant to hold up against future quantum computers too
 - **You decide who gets in.** Each person who knocks reads you a code, and you pick it out of four. Wrong one keeps them out
-- **Big files are fine.** Up to 20 TB at a time, and nothing to pay. Drop out halfway and it carries on when you're back
+- **Big files are fine.** Up to 20 TB at a time, and nothing to pay. If you fall out of window halfway, it carries on when you're back
 - **More people, more speed.** In a bigger room, people pass on the pieces they already have
 - **On Windows, Linux and Android**, and you can build it for macOS. Any of them can join any other
 - **Nothing left behind.** No history and no logs. If a computer crashes halfway through, what's left on its disk can't be read, unless you chose to save straight into the folder
