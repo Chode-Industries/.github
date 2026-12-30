@@ -7,7 +7,7 @@
 
 <p align="center">Free, open source tools that do one job, then disappear themselves and leave no trace.</p>
 
-Welcome to factory, comrade. Officially, this factory makes pipe fittings. Officially, you were never here.
+Welcome to factory, comrade. Officially, this factory makes pipe fittings. Officially, you were never here. All staff trained in gulag. Very punctual, very good with shovel.
 
 Where I grew up, wall had ears, lamp had ears, and neighbour had ears and also notebook. Now everybody has telephone that does all three, and pays monthly for it. We do not like. So we make tools that know nothing. You cannot question a hammer.
 
@@ -25,7 +25,7 @@ Where I grew up, wall had ears, lamp had ears, and neighbour had ears and also n
 - **Big files are fine.** Up to 20 TB at a time, and nothing to pay. If you fall out of window halfway, it carries on when you're back
 - **More people, more speed.** In a bigger room, people pass on the pieces they already have
 - **On Windows, Linux and Android**, and you can build it for macOS. Any of them can join any other
-- **Nothing left behind.** No history and no logs. If a computer crashes halfway through, what's left on its disk can't be read, unless you chose to save straight into the folder
+- **Nothing left behind.** No history and no logs. We carried enough logs in gulag. If a computer crashes halfway through, what's left on its disk can't be read, unless you chose to save straight into the folder
 - **Hardened Winamp skin parser.** Even in hard times, there must be skins, and nobody checks skins like we check skins
 
 ### How two devices find each other
