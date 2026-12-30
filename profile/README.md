@@ -41,6 +41,13 @@ Everybody says "private". Nobody says from who. We say it here, before you find 
 - Your internet provider can see that you're sending something, but not what
 - Two very strict networks can't always connect directly
 
+## Friends of factory
+
+Comrade Amery digs here with us. At night he has second factory, [Swampsoft](https://github.com/swamp-soft). We allow it, because tools are good. Free and open source too, for Windows, Linux and Mac:
+
+- **[Pirogue](https://github.com/swamp-soft/pirogue)** is terminal, for comrades who are tired of PowerShell. Is blue room with no chairs
+- **[Hogwatch](https://github.com/swamp-soft/hogwatch)** shows every process on your computer, and who started it. In my country this was whole ministry
+
 ### Use it at your own risk
 
 This part is lawyer. Lawyer has no jokes.
